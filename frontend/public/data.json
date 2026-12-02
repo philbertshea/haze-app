@@ -1,5 +1,5 @@
 {
-	"lastUpdated": "2026-12-02T07:00:00+08:00",
+	"lastUpdated": "2026-12-02T08:00:00+08:00",
 	"regions": [
 		{
 			"name": "north",
@@ -48,57 +48,57 @@
 		"co_sub_index": {
 			"central": 6,
 			"east": 6,
-			"north": 7,
-			"south": 3,
+			"north": 6,
+			"south": 2,
 			"west": 6
 		},
 		"no2_one_hour_max": {
-			"central": 14,
-			"east": 27,
+			"central": 13,
+			"east": 31,
 			"north": 18,
-			"south": 16,
-			"west": 19
+			"south": 20,
+			"west": 17
 		},
 		"o3_eight_hour_max": {
 			"central": 7,
 			"east": 5,
 			"north": 5,
-			"south": 8,
+			"south": 9,
 			"west": 4
 		},
 		"o3_sub_index": {
 			"central": 3,
 			"east": 2,
 			"north": 2,
-			"south": 3,
+			"south": 4,
 			"west": 2
 		},
 		"pm10_sub_index": {
 			"central": 19,
-			"east": 24,
+			"east": 23,
 			"north": 20,
 			"south": 16,
 			"west": 27
 		},
 		"pm10_twenty_four_hourly": {
 			"central": 19,
-			"east": 24,
+			"east": 23,
 			"north": 20,
 			"south": 16,
 			"west": 27
 		},
 		"pm25_one_hourly": {
 			"central": 7,
-			"east": 11,
-			"north": 7,
-			"south": 8,
-			"west": 11
+			"east": 7,
+			"north": 11,
+			"south": 5,
+			"west": 13
 		},
 		"pm25_sub_index": {
 			"central": 36,
-			"east": 45,
+			"east": 44,
 			"north": 36,
-			"south": 36,
+			"south": 35,
 			"west": 36
 		},
 		"pm25_twenty_four_hourly": {
@@ -110,9 +110,9 @@
 		},
 		"psi_twenty_four_hourly": {
 			"central": 36,
-			"east": 45,
+			"east": 44,
 			"north": 36,
-			"south": 36,
+			"south": 35,
 			"west": 36
 		},
 		"so2_sub_index": {
@@ -133,18 +133,18 @@
 	"derivedReadings": {
 		"psi1h_from_pm25_one_hourly": {
 			"central": 29,
-			"east": 46,
-			"north": 29,
-			"south": 33,
-			"west": 46
+			"east": 29,
+			"north": 46,
+			"south": 21,
+			"west": 52
 		},
 		"usaqi_from_pm25_one_hourly": {
 			"central": 29,
-			"east": 46,
-			"north": 29,
-			"south": 33,
-			"west": 46
+			"east": 29,
+			"north": 46,
+			"south": 21,
+			"west": 53
 		}
 	},
-	"fetchedAt": "2026-12-01T23:01:40Z"
+	"fetchedAt": "2026-12-02T00:01:36Z"
 }
