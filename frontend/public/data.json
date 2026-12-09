@@ -1,5 +1,5 @@
 {
-	"lastUpdated": "2026-12-09T20:00:00+08:00",
+	"lastUpdated": "2026-12-09T21:00:00+08:00",
 	"regions": [
 		{
 			"name": "north",
@@ -48,49 +48,49 @@
 		"co_sub_index": {
 			"central": 4,
 			"east": 5,
-			"north": 4,
+			"north": 5,
 			"south": 3,
 			"west": 3
 		},
 		"no2_one_hour_max": {
-			"central": 19,
-			"east": 30,
-			"north": 24,
-			"south": 15,
-			"west": 16
-		},
-		"o3_eight_hour_max": {
-			"central": 53,
-			"east": 37,
-			"north": 64,
-			"south": 42,
-			"west": 37
-		},
-		"o3_sub_index": {
-			"central": 22,
-			"east": 16,
-			"north": 27,
-			"south": 18,
+			"central": 16,
+			"east": 33,
+			"north": 23,
+			"south": 13,
 			"west": 15
 		},
+		"o3_eight_hour_max": {
+			"central": 44,
+			"east": 29,
+			"north": 54,
+			"south": 34,
+			"west": 34
+		},
+		"o3_sub_index": {
+			"central": 19,
+			"east": 12,
+			"north": 23,
+			"south": 15,
+			"west": 14
+		},
 		"pm10_sub_index": {
-			"central": 26,
+			"central": 25,
 			"east": 24,
-			"north": 22,
+			"north": 21,
 			"south": 18,
 			"west": 36
 		},
 		"pm10_twenty_four_hourly": {
-			"central": 26,
+			"central": 25,
 			"east": 24,
-			"north": 22,
+			"north": 21,
 			"south": 18,
 			"west": 36
 		},
 		"pm25_one_hourly": {
-			"central": 15,
-			"east": 8,
-			"north": 8,
+			"central": 10,
+			"east": 7,
+			"north": 12,
 			"south": 5,
 			"west": 8
 		},
@@ -98,11 +98,11 @@
 			"central": 54,
 			"east": 41,
 			"north": 51,
-			"south": 43,
+			"south": 42,
 			"west": 55
 		},
 		"pm25_twenty_four_hourly": {
-			"central": 15,
+			"central": 14,
 			"east": 10,
 			"north": 12,
 			"south": 10,
@@ -112,7 +112,7 @@
 			"central": 54,
 			"east": 41,
 			"north": 51,
-			"south": 43,
+			"south": 42,
 			"west": 55
 		},
 		"so2_sub_index": {
@@ -132,19 +132,19 @@
 	},
 	"derivedReadings": {
 		"psi1h_from_pm25_one_hourly": {
-			"central": 54,
-			"east": 33,
-			"north": 33,
+			"central": 42,
+			"east": 29,
+			"north": 50,
 			"south": 21,
 			"west": 33
 		},
 		"usaqi_from_pm25_one_hourly": {
-			"central": 57,
-			"east": 33,
-			"north": 33,
+			"central": 42,
+			"east": 29,
+			"north": 50,
 			"south": 21,
 			"west": 33
 		}
 	},
-	"fetchedAt": "2026-12-09T12:01:36Z"
+	"fetchedAt": "2026-12-09T13:01:47Z"
 }
