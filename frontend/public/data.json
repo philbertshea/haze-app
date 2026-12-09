@@ -1,5 +1,5 @@
 {
-	"lastUpdated": "2026-12-09T12:00:00+08:00",
+	"lastUpdated": "2026-12-09T13:00:00+08:00",
 	"regions": [
 		{
 			"name": "north",
@@ -53,66 +53,66 @@
 			"west": 4
 		},
 		"no2_one_hour_max": {
-			"central": 15,
+			"central": 10,
 			"east": 17,
-			"north": 4,
-			"south": 21,
-			"west": 14
+			"north": 3,
+			"south": 20,
+			"west": 10
 		},
 		"o3_eight_hour_max": {
-			"central": 20,
-			"east": 20,
-			"north": 39,
-			"south": 15,
-			"west": 11
+			"central": 30,
+			"east": 27,
+			"north": 47,
+			"south": 23,
+			"west": 15
 		},
 		"o3_sub_index": {
-			"central": 8,
-			"east": 9,
-			"north": 17,
-			"south": 6,
-			"west": 5
+			"central": 13,
+			"east": 12,
+			"north": 20,
+			"south": 10,
+			"west": 6
 		},
 		"pm10_sub_index": {
-			"central": 27,
+			"central": 26,
 			"east": 24,
 			"north": 23,
 			"south": 20,
 			"west": 37
 		},
 		"pm10_twenty_four_hourly": {
-			"central": 27,
+			"central": 26,
 			"east": 24,
 			"north": 23,
 			"south": 20,
 			"west": 37
 		},
 		"pm25_one_hourly": {
-			"central": 9,
-			"east": 10,
+			"central": 11,
+			"east": 11,
 			"north": 11,
-			"south": 6,
-			"west": 9
+			"south": 10,
+			"west": 10
 		},
 		"pm25_sub_index": {
 			"central": 55,
-			"east": 41,
+			"east": 42,
 			"north": 51,
-			"south": 41,
+			"south": 42,
 			"west": 55
 		},
 		"pm25_twenty_four_hourly": {
-			"central": 16,
+			"central": 15,
 			"east": 10,
-			"north": 12,
+			"north": 13,
 			"south": 10,
 			"west": 16
 		},
 		"psi_twenty_four_hourly": {
 			"central": 55,
-			"east": 41,
+			"east": 42,
 			"north": 51,
-			"south": 41,
+			"south": 42,
 			"west": 55
 		},
 		"so2_sub_index": {
@@ -132,19 +132,19 @@
 	},
 	"derivedReadings": {
 		"psi1h_from_pm25_one_hourly": {
-			"central": 38,
-			"east": 42,
+			"central": 46,
+			"east": 46,
 			"north": 46,
-			"south": 25,
-			"west": 38
+			"south": 42,
+			"west": 42
 		},
 		"usaqi_from_pm25_one_hourly": {
-			"central": 38,
-			"east": 42,
+			"central": 46,
+			"east": 46,
 			"north": 46,
-			"south": 25,
-			"west": 38
+			"south": 42,
+			"west": 42
 		}
 	},
-	"fetchedAt": "2026-12-09T04:01:34Z"
+	"fetchedAt": "2026-12-09T05:01:37Z"
 }
