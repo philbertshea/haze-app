@@ -1,5 +1,5 @@
 {
-	"lastUpdated": "2026-12-12T07:00:00+08:00",
+	"lastUpdated": "2026-12-12T08:00:00+08:00",
 	"regions": [
 		{
 			"name": "north",
@@ -53,52 +53,52 @@
 			"west": 5
 		},
 		"no2_one_hour_max": {
-			"central": 11,
-			"east": 25,
-			"north": 10,
-			"south": 16,
-			"west": 17
+			"central": 14,
+			"east": 28,
+			"north": 9,
+			"south": 23,
+			"west": 16
 		},
 		"o3_eight_hour_max": {
 			"central": 8,
-			"east": 11,
-			"north": 16,
-			"south": 9,
-			"west": 3
+			"east": 12,
+			"north": 14,
+			"south": 10,
+			"west": 4
 		},
 		"o3_sub_index": {
 			"central": 3,
 			"east": 5,
-			"north": 7,
+			"north": 6,
 			"south": 4,
-			"west": 1
+			"west": 2
 		},
 		"pm10_sub_index": {
-			"central": 23,
+			"central": 22,
 			"east": 19,
-			"north": 19,
+			"north": 18,
 			"south": 17,
 			"west": 30
 		},
 		"pm10_twenty_four_hourly": {
-			"central": 23,
+			"central": 22,
 			"east": 19,
-			"north": 19,
+			"north": 18,
 			"south": 17,
 			"west": 30
 		},
 		"pm25_one_hourly": {
-			"central": 6,
-			"east": 5,
-			"north": 4,
-			"south": 5,
-			"west": 12
+			"central": 7,
+			"east": 12,
+			"north": 8,
+			"south": 8,
+			"west": 8
 		},
 		"pm25_sub_index": {
-			"central": 47,
+			"central": 44,
 			"east": 37,
-			"north": 39,
-			"south": 38,
+			"north": 37,
+			"south": 36,
 			"west": 45
 		},
 		"pm25_twenty_four_hourly": {
@@ -109,10 +109,10 @@
 			"west": 11
 		},
 		"psi_twenty_four_hourly": {
-			"central": 47,
+			"central": 44,
 			"east": 37,
-			"north": 39,
-			"south": 38,
+			"north": 37,
+			"south": 36,
 			"west": 45
 		},
 		"so2_sub_index": {
@@ -132,19 +132,19 @@
 	},
 	"derivedReadings": {
 		"psi1h_from_pm25_one_hourly": {
-			"central": 25,
-			"east": 21,
-			"north": 17,
-			"south": 21,
-			"west": 50
+			"central": 29,
+			"east": 50,
+			"north": 33,
+			"south": 33,
+			"west": 33
 		},
 		"usaqi_from_pm25_one_hourly": {
-			"central": 25,
-			"east": 21,
-			"north": 17,
-			"south": 21,
-			"west": 50
+			"central": 29,
+			"east": 50,
+			"north": 33,
+			"south": 33,
+			"west": 33
 		}
 	},
-	"fetchedAt": "2026-12-11T23:01:36Z"
+	"fetchedAt": "2026-12-12T00:01:33Z"
 }
