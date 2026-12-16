@@ -1,5 +1,5 @@
 {
-	"lastUpdated": "2026-12-16T12:00:00+08:00",
+	"lastUpdated": "2026-12-16T13:00:00+08:00",
 	"regions": [
 		{
 			"name": "north",
@@ -40,7 +40,7 @@
 	"readings": {
 		"co_eight_hour_max": {
 			"central": 1,
-			"east": 1,
+			"east": 0,
 			"north": 0,
 			"south": 0,
 			"west": 0
@@ -53,16 +53,16 @@
 			"west": 3
 		},
 		"no2_one_hour_max": {
-			"central": 16,
-			"east": 16,
-			"north": 15,
-			"south": 22,
-			"west": 16
+			"central": 17,
+			"east": 20,
+			"north": 14,
+			"south": 19,
+			"west": 20
 		},
 		"o3_eight_hour_max": {
-			"central": 11,
-			"east": 9,
-			"north": 21,
+			"central": 12,
+			"east": 10,
+			"north": 22,
 			"south": 7,
 			"west": 7
 		},
@@ -77,26 +77,26 @@
 			"central": 23,
 			"east": 22,
 			"north": 20,
-			"south": 17,
-			"west": 29
+			"south": 16,
+			"west": 28
 		},
 		"pm10_twenty_four_hourly": {
 			"central": 23,
 			"east": 22,
 			"north": 20,
-			"south": 17,
-			"west": 29
+			"south": 16,
+			"west": 28
 		},
 		"pm25_one_hourly": {
-			"central": 6,
-			"east": 9,
-			"north": 6,
-			"south": 9,
-			"west": 9
+			"central": 7,
+			"east": 11,
+			"north": 5,
+			"south": 7,
+			"west": 4
 		},
 		"pm25_sub_index": {
-			"central": 40,
-			"east": 34,
+			"central": 41,
+			"east": 35,
 			"north": 31,
 			"south": 33,
 			"west": 38
@@ -109,8 +109,8 @@
 			"west": 9
 		},
 		"psi_twenty_four_hourly": {
-			"central": 40,
-			"east": 34,
+			"central": 41,
+			"east": 35,
 			"north": 31,
 			"south": 33,
 			"west": 38
@@ -132,19 +132,19 @@
 	},
 	"derivedReadings": {
 		"psi1h_from_pm25_one_hourly": {
-			"central": 25,
-			"east": 38,
-			"north": 25,
-			"south": 38,
-			"west": 38
+			"central": 29,
+			"east": 46,
+			"north": 21,
+			"south": 29,
+			"west": 17
 		},
 		"usaqi_from_pm25_one_hourly": {
-			"central": 25,
-			"east": 38,
-			"north": 25,
-			"south": 38,
-			"west": 38
+			"central": 29,
+			"east": 46,
+			"north": 21,
+			"south": 29,
+			"west": 17
 		}
 	},
-	"fetchedAt": "2026-12-16T04:01:36Z"
+	"fetchedAt": "2026-12-16T05:01:32Z"
 }
