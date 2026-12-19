@@ -1,5 +1,5 @@
 {
-	"lastUpdated": "2026-12-20T01:00:00+08:00",
+	"lastUpdated": "2026-12-20T02:00:00+08:00",
 	"regions": [
 		{
 			"name": "north",
@@ -53,52 +53,52 @@
 			"west": 3
 		},
 		"no2_one_hour_max": {
-			"central": 16,
-			"east": 4,
-			"north": 21,
-			"south": 18,
-			"west": 11
+			"central": 15,
+			"east": 5,
+			"north": 19,
+			"south": 16,
+			"west": 10
 		},
 		"o3_eight_hour_max": {
-			"central": 13,
+			"central": 12,
 			"east": 16,
-			"north": 23,
+			"north": 22,
 			"south": 10,
-			"west": 12
+			"west": 11
 		},
 		"o3_sub_index": {
-			"central": 6,
+			"central": 5,
 			"east": 7,
-			"north": 10,
+			"north": 9,
 			"south": 4,
 			"west": 5
 		},
 		"pm10_sub_index": {
-			"central": 15,
+			"central": 16,
 			"east": 18,
 			"north": 17,
 			"south": 16,
 			"west": 22
 		},
 		"pm10_twenty_four_hourly": {
-			"central": 15,
+			"central": 16,
 			"east": 18,
 			"north": 17,
 			"south": 16,
 			"west": 22
 		},
 		"pm25_one_hourly": {
-			"central": 4,
-			"east": 3,
+			"central": 8,
+			"east": 6,
 			"north": 5,
-			"south": 4,
-			"west": 7
+			"south": 10,
+			"west": 6
 		},
 		"pm25_sub_index": {
-			"central": 25,
+			"central": 26,
 			"east": 29,
 			"north": 31,
-			"south": 29,
+			"south": 30,
 			"west": 28
 		},
 		"pm25_twenty_four_hourly": {
@@ -109,10 +109,10 @@
 			"west": 7
 		},
 		"psi_twenty_four_hourly": {
-			"central": 25,
+			"central": 26,
 			"east": 29,
 			"north": 31,
-			"south": 29,
+			"south": 30,
 			"west": 28
 		},
 		"so2_sub_index": {
@@ -132,19 +132,19 @@
 	},
 	"derivedReadings": {
 		"psi1h_from_pm25_one_hourly": {
-			"central": 17,
-			"east": 13,
+			"central": 33,
+			"east": 25,
 			"north": 21,
-			"south": 17,
-			"west": 29
+			"south": 42,
+			"west": 25
 		},
 		"usaqi_from_pm25_one_hourly": {
-			"central": 17,
-			"east": 13,
+			"central": 33,
+			"east": 25,
 			"north": 21,
-			"south": 17,
-			"west": 29
+			"south": 42,
+			"west": 25
 		}
 	},
-	"fetchedAt": "2026-12-19T17:01:51Z"
+	"fetchedAt": "2026-12-19T18:01:37Z"
 }
