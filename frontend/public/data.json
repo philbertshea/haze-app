@@ -1,5 +1,5 @@
 {
-	"lastUpdated": "2026-12-24T09:00:00+08:00",
+	"lastUpdated": "2026-12-24T10:00:00+08:00",
 	"regions": [
 		{
 			"name": "north",
@@ -47,27 +47,27 @@
 		},
 		"co_sub_index": {
 			"central": 5,
-			"east": 7,
+			"east": 8,
 			"north": 6,
 			"south": 3,
 			"west": 2
 		},
 		"no2_one_hour_max": {
-			"central": 11,
-			"east": 9,
-			"north": 19,
-			"south": 14,
-			"west": 6
+			"central": 15,
+			"east": 8,
+			"north": 17,
+			"south": 12,
+			"west": 8
 		},
 		"o3_eight_hour_max": {
-			"central": 17,
-			"east": 15,
-			"north": 23,
+			"central": 15,
+			"east": 16,
+			"north": 24,
 			"south": 16,
-			"west": 13
+			"west": 12
 		},
 		"o3_sub_index": {
-			"central": 7,
+			"central": 6,
 			"east": 7,
 			"north": 10,
 			"south": 7,
@@ -88,29 +88,29 @@
 			"west": 22
 		},
 		"pm25_one_hourly": {
-			"central": 14,
-			"east": 11,
+			"central": 18,
+			"east": 10,
 			"north": 11,
-			"south": 7,
-			"west": 8
+			"south": 9,
+			"west": 16
 		},
 		"pm25_sub_index": {
-			"central": 33,
-			"east": 35,
+			"central": 34,
+			"east": 36,
 			"north": 34,
 			"south": 35,
 			"west": 29
 		},
 		"pm25_twenty_four_hourly": {
 			"central": 8,
-			"east": 8,
+			"east": 9,
 			"north": 8,
 			"south": 8,
 			"west": 7
 		},
 		"psi_twenty_four_hourly": {
-			"central": 33,
-			"east": 35,
+			"central": 34,
+			"east": 36,
 			"north": 34,
 			"south": 35,
 			"west": 29
@@ -132,19 +132,19 @@
 	},
 	"derivedReadings": {
 		"psi1h_from_pm25_one_hourly": {
-			"central": 53,
-			"east": 46,
+			"central": 58,
+			"east": 42,
 			"north": 46,
-			"south": 29,
-			"west": 33
+			"south": 38,
+			"west": 55
 		},
 		"usaqi_from_pm25_one_hourly": {
-			"central": 55,
-			"east": 46,
+			"central": 63,
+			"east": 42,
 			"north": 46,
-			"south": 29,
-			"west": 33
+			"south": 38,
+			"west": 59
 		}
 	},
-	"fetchedAt": "2026-12-24T01:01:49Z"
+	"fetchedAt": "2026-12-24T02:01:51Z"
 }
