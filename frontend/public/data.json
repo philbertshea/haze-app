@@ -1,5 +1,5 @@
 {
-	"lastUpdated": "2026-12-31T16:00:00+08:00",
+	"lastUpdated": "2026-12-31T17:00:00+08:00",
 	"regions": [
 		{
 			"name": "north",
@@ -48,55 +48,55 @@
 		"co_sub_index": {
 			"central": 4,
 			"east": 4,
-			"north": 4,
+			"north": 3,
 			"south": 4,
 			"west": 2
 		},
 		"no2_one_hour_max": {
-			"central": 10,
-			"east": 17,
-			"north": 16,
-			"south": 10,
-			"west": 22
+			"central": 14,
+			"east": 16,
+			"north": 18,
+			"south": 14,
+			"west": 28
 		},
 		"o3_eight_hour_max": {
-			"central": 24,
-			"east": 18,
-			"north": 33,
+			"central": 25,
+			"east": 19,
+			"north": 34,
 			"south": 17,
 			"west": 14
 		},
 		"o3_sub_index": {
-			"central": 10,
+			"central": 11,
 			"east": 8,
-			"north": 14,
+			"north": 15,
 			"south": 7,
 			"west": 6
 		},
 		"pm10_sub_index": {
 			"central": 20,
 			"east": 23,
-			"north": 17,
+			"north": 16,
 			"south": 15,
-			"west": 27
+			"west": 26
 		},
 		"pm10_twenty_four_hourly": {
 			"central": 20,
 			"east": 23,
-			"north": 17,
+			"north": 16,
 			"south": 15,
-			"west": 27
+			"west": 26
 		},
 		"pm25_one_hourly": {
-			"central": 4,
-			"east": 5,
-			"north": 3,
-			"south": 4,
-			"west": 4
+			"central": 7,
+			"east": 4,
+			"north": 4,
+			"south": 11,
+			"west": 5
 		},
 		"pm25_sub_index": {
 			"central": 35,
-			"east": 42,
+			"east": 41,
 			"north": 31,
 			"south": 31,
 			"west": 30
@@ -110,7 +110,7 @@
 		},
 		"psi_twenty_four_hourly": {
 			"central": 35,
-			"east": 42,
+			"east": 41,
 			"north": 31,
 			"south": 31,
 			"west": 30
@@ -132,19 +132,19 @@
 	},
 	"derivedReadings": {
 		"psi1h_from_pm25_one_hourly": {
-			"central": 17,
-			"east": 21,
-			"north": 13,
-			"south": 17,
-			"west": 17
+			"central": 29,
+			"east": 17,
+			"north": 17,
+			"south": 46,
+			"west": 21
 		},
 		"usaqi_from_pm25_one_hourly": {
-			"central": 17,
-			"east": 21,
-			"north": 13,
-			"south": 17,
-			"west": 17
+			"central": 29,
+			"east": 17,
+			"north": 17,
+			"south": 46,
+			"west": 21
 		}
 	},
-	"fetchedAt": "2026-12-31T08:01:42Z"
+	"fetchedAt": "2026-12-31T09:01:33Z"
 }
